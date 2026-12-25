@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://thatsuks.github.io/No-Fate/sitemap.xml
